@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professor Muthu Ramachandran — Cyber security, AI and blockchain</title>
+<meta name="description" content="Professor of cyber security, AI and blockchain. 35 years across industrial research and higher education. Certified IASME/NCSC Cyber Essentials assessor and Cyber Advisor.">
+<meta name="author" content="Muthu Ramachandran">
+<link rel="canonical" href="https://muthuuk.github.io/mycv/">
+<meta property="og:title" content="Professor Muthu Ramachandran">
+<meta property="og:description" content="Cyber security, AI and blockchain. Standards contributor and practising certified assessor.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap mast-inner">
+    <div class="mast-id">
+      <span class="mono eyebrow">Forti5 Technologies · UNISA</span>
+      <a class="mast-name" href="#top">M. Ramachandran</a>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#books">Books</a>
+      <a href="#practice">Practice</a>
+      <a href="#career">Career</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="mono eyebrow reveal">Professor of Cyber Security, AI and Blockchain</p>
+    <h1 class="reveal">Muthu<br>Ramachandran</h1>
+    <p class="lede reveal">
+      Every generation of technology arrives before the engineering discipline
+      that would make it safe to use. I have spent thirty-five years supplying
+      that discipline — first for software reuse, then the cloud, then security,
+      now AI and blockchain.
+    </p>
+
+    <ul class="creds reveal">
+      <li><span class="mono">PhD</span> Lancaster, under Ian Sommerville</li>
+      <li><span class="mono">FBCS · SMIEEE · SMACM · FIoA · SFHEA</span></li>
+      <li><span class="mono">ISO/IEC 25059</span> contributor, JTC1/SC42</li>
+    </ul>
+
+    <div class="hero-flag reveal">
+      <p>
+        <strong>And, unusually for a professor:</strong> a currently certified
+        IASME&nbsp;/&nbsp;NCSC Cyber Essentials, Cyber Essentials&nbsp;Plus and
+        IoT Assurance assessor, and Cyber Advisor. I assess real organisations
+        against real controls every week, which is where the research gets tested.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SNAPSHOT ══ -->
+<section class="band" id="snapshot">
+  <div class="wrap">
+    <figure class="fig reveal">
+      <img src="assets/impact_snapshot.svg" alt="Snapshot: 35+ years across industry and academia, 12 authored books and 16 edited, 20+ PhD completions supervised, h-index 17 with over 1,500 citations, four certification schemes assessed against.">
+    </figure>
+  </div>
+</section>
+
+<!-- ══ RESEARCH ══ -->
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">01</span>
+      <h2>Research</h2>
+      <p class="sec-sub">Frameworks and methods a practitioner can pick up and apply, rather than observations about a phenomenon.</p>
+    </div>
+
+    <figure class="fig reveal">
+      <img src="assets/research_output.svg" alt="Radial chart of research output: 200+ refereed conference papers, 60 journal articles, 45+ book chapters, 16 edited books, 12 authored books, 20 PhD completions, 20 keynotes, 25 conference chair roles. Centre shows h-index 17 and over 1,500 citations.">
+      <figcaption>Output by type across thirty-five years. Arc length is proportional to count.</figcaption>
+    </figure>
+
+    <figure class="fig reveal">
+      <img src="assets/research_themes.svg" alt="Four research themes: software engineering, cyber security, AI and ethics, blockchain and health — each with four sub-areas.">
+      <figcaption>Four themes, one continuous programme.</figcaption>
+    </figure>
+
+    <div class="cols reveal">
+      <article class="card">
+        <h3>Frameworks originated</h3>
+        <ul class="tight">
+          <li><strong>V-EGRCSbyD</strong> — Validation, Ethics, Governance, Risk, Compliance and Security by Design</li>
+          <li><strong>V-Gate</strong> — incident-grounded pre-deployment AI governance</li>
+          <li><strong>SEF-SCC</strong> — software engineering framework for service and cloud computing</li>
+          <li><strong>PRISM</strong> — software process improvement, deployed in four companies</li>
+          <li><strong>Koala</strong> — component model, co-originated at Philips and shipped in products</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Funded research</h3>
+        <ul class="tight">
+          <li>ESPRIT/FP5 <strong>MultiSpace</strong> — £3m, work-package lead</li>
+          <li>FP5 ARES; FP7 AGUASOCIAL; EPSRC viewpoint-oriented test and quality</li>
+          <li>Ten <strong>TEXMiN</strong> projects, Dept. of Science &amp; Technology, India</li>
+          <li>Microsoft Azure and Elsevier ICSR Lab awards</li>
+          <li>Advance HE ICS Development Fund; NTI Innovation Voucher</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Recognition</h3>
+        <ul class="tight">
+          <li><strong>European Identity &amp; Cloud Award 2016</strong> — Best Project in Research</li>
+          <li>Top Blockchain Voice, LinkedIn 2023</li>
+          <li>Global Excellence Award 2023, Anexas Consultancy SE</li>
+          <li>IGI Global Excellence in Research Journal Award 2015</li>
+          <li>Judge, Computing AI &amp; Software Development Awards 2026</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="pubs reveal">
+      <h3>Selected recent publications</h3>
+      <ol class="pub-list">
+        <li><span class="yr mono">2026</span> Lightweight consensus for blockchain–IoT in smart cities: a hierarchical framework. <em>Academia Engineering</em>, 3(2).</li>
+        <li><span class="yr mono">2025</span> with S. Fouracre. Rich data versus quantity of data in code generation AI. <em>Blockchain in Healthcare Today</em>, 8.</li>
+        <li><span class="yr mono">2025</span> with T. J. Chaffer. AI agents in healthcare: the need for governance. <em>Telehealth and Medicine Today</em>.</li>
+        <li><span class="yr mono">2024</span> Ethics of blockchain by design: guiding a responsible future for healthcare innovation. <em>Blockchain in Healthcare Today</em>, 7.</li>
+        <li><span class="yr mono">2023</span> S3EF-HBCAs: a secure and sustainable framework for healthcare blockchain applications. <em>Blockchain in Healthcare Today</em>, 6.</li>
+        <li><span class="yr mono">2016</span> with V. Chang. Towards achieving cloud data security with the Cloud Computing Adoption Framework. <em>IEEE Transactions on Services Computing</em>, 9(1) — <strong>the journal’s most-accessed article</strong>.</li>
+        <li><span class="yr mono">2016</span> Software security requirements engineering and management as an emerging cloud service. <em>Int. Journal of Information Management</em>, 36(4).</li>
+      </ol>
+      <p class="more"><a href="https://tinyurl.com/muthu-pub">Full publication list</a> · <a href="https://orcid.org/0000-0002-5303-3100">ORCID</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=8676632200">Scopus</a> · <a href="https://github.com/Muthuuk">Code on GitHub</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TEACHING ══ -->
+<section class="band" id="teaching">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">02</span>
+      <h2>Teaching</h2>
+      <p class="sec-sub">Producing judgement, not recall. Students will spend a career making decisions under uncertainty, with incomplete information.</p>
+    </div>
+
+    <figure class="fig reveal">
+      <img src="assets/teaching_methods.svg" alt="Teaching methods radiating from Neural Pathway Based Learning at the centre: problem-based learning, active learning in cyber security, real case-study learning, flipped classroom, example-based learning, and research integration.">
+      <figcaption>Six methods around Neural Pathway Based Learning, developed with Advance HE funding.</figcaption>
+    </figure>
+
+    <div class="cols reveal">
+      <article class="card">
+        <h3>Modules designed and led</h3>
+        <ul class="tight">
+          <li>Secure Software Engineering (Level 6, from 2011)</li>
+          <li>Computer Forensics</li>
+          <li>Software Security Engineering</li>
+          <li>Service-Oriented Architecture</li>
+          <li>Cloud Computing Development</li>
+          <li>Research Practice and Dissertation</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Programmes validated</h3>
+        <ul class="tight">
+          <li>MSc Software Engineering</li>
+          <li>MSc Managing Software Development</li>
+          <li>MSc Mobile and Distributed Systems</li>
+          <li>MSc Web Engineering</li>
+          <li>MEng pathways; computer forensics and cloud provision</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Certification designed</h3>
+        <ul class="tight">
+          <li><strong>CVEP</strong> — Certified Vibe Engineering Practitioner, 13 modules on governed AI-assisted development</li>
+          <li><strong>AI Ethics by Design</strong> — online course, Udemy</li>
+          <li>AWS Educate Educator; Certified DevOps Software Engineer</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="stat-row reveal">
+      <div class="stat"><span class="big">20+</span><span class="lbl">PhD completions supervised</span></div>
+      <div class="stat"><span class="big">20+</span><span class="lbl">further doctorates advised or examined</span></div>
+      <div class="stat"><span class="big">9</span><span class="lbl">universities examined for, over 20 years</span></div>
+      <div class="stat"><span class="big">2015</span><span class="lbl">Advance HE fellowship mentor since</span></div>
+    </div>
+    <p class="note reveal">Graduates now hold chairs and senior industry posts in the UK, Sudan, Jordan, India and beyond. Voted Postgraduate Research Supervisor of the Year in the Golden Robes awards.</p>
+  </div>
+</section>
+
+<!-- ══ BOOKS ══ -->
+<section id="books">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">03</span>
+      <h2>Books</h2>
+      <p class="sec-sub">Twelve authored, sixteen edited, forty-five chapters. A textbook adopted onto a programme reaches every student who takes the module, for years.</p>
+    </div>
+
+    <div class="shelf reveal">
+      <article class="book">
+        <span class="mono pub">Springer · 2026</span>
+        <h3>AI for Cybersecurity</h3>
+        <p class="vol">Volume 1 — Principles, Frameworks, and Practical Implementation</p>
+        <p class="isbn mono">978-3-032-17366-9</p>
+        <a href="https://link.springer.com/book/9783032173669">View →</a>
+      </article>
+      <article class="book">
+        <span class="mono pub">Springer · 2026</span>
+        <h3>AI for Cybersecurity</h3>
+        <p class="vol">Volume 2 — Emerging Technologies, Ethics, and Societal Impact</p>
+        <p class="isbn mono">978-3-032-25873-1</p>
+        <a href="https://link.springer.com/book/9783032258731">View →</a>
+      </article>
+      <article class="book">
+        <span class="mono pub">Springer Nature · 2026</span>
+        <h3>Engineering Ethics of AI by Design</h3>
+        <p class="vol">Principles, Practices, and Frameworks for Responsible AI</p>
+        <p class="isbn mono">978-981-95-2908-7</p>
+        <a href="https://link.springer.com/book/10.1007/978-981-95-2909-4">View →</a>
+      </article>
+      <article class="book">
+        <span class="mono pub">Elsevier · 2027</span>
+        <h3>Ethics of Blockchain by Design</h3>
+        <p class="vol">Security, privacy, governance and sovereignty as design problems</p>
+        <p class="isbn mono">978-0-443-48511-4</p>
+        <a href="https://shop.elsevier.com/books/ethics-of-blockchain-by-design/ramachandran/978-0-443-48511-4">View →</a>
+      </article>
+      <article class="book">
+        <span class="mono pub">Springer · 2025</span>
+        <h3>Blockchain Software Engineering</h3>
+        <p class="vol">Secure and Sustainable Frameworks for Healthcare Applications</p>
+        <p class="isbn mono">978-981-96-4359-2</p>
+        <a href="https://link.springer.com/book/9789819643592">View →</a>
+      </article>
+      <article class="book forthcoming">
+        <span class="mono pub">In production</span>
+        <h3>Five more, 2027</h3>
+        <p class="vol">AI for Modern Software Engineering (Springer) · AI for Software Testing of Modern Applications (CRC) · AI for Software Engineering Productivity and Quality (Elsevier) · A Clinical Guide to AI in Healthcare and Strategic Guide to AI in Healthcare (Routledge)</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRACTICE ══ -->
+<section class="band" id="practice">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">04</span>
+      <h2>Practice</h2>
+      <p class="sec-sub">The part that keeps the research honest. I see where national guidance breaks down, because I watch it break down.</p>
+    </div>
+
+    <div class="cols reveal">
+      <article class="card accent">
+        <h3>Certified assessment</h3>
+        <p>IASME&nbsp;/&nbsp;NCSC certified assessor for Cyber Essentials, Cyber Essentials&nbsp;Plus, IoT Cyber and IoT Assurance, and NCSC Cyber Advisor. Assessment, technical verification and remediation for UK SMEs, charities and professional-service firms.</p>
+      </article>
+      <article class="card accent">
+        <h3>Data protection</h3>
+        <p>Lead assessor for UK GDPR and data protection audits, including a multi-department programme producing eight formal findings reports and a cross-organisational risk analysis.</p>
+      </article>
+      <article class="card accent">
+        <h3>Vulnerability management</h3>
+        <p>Nessus and Qualys-driven remediation across client estates — CVE-2013-3900 WinVerifyTrust, unquoted service paths, AutoPlay and account hardening.</p>
+      </article>
+      <article class="card accent">
+        <h3>Platform architecture</h3>
+        <p>Architect and delivery lead of the Forti5 assessment platform: a SaaS product combining assessment workflow, agent-based host scanning and vulnerability reporting.</p>
+      </article>
+      <article class="card accent">
+        <h3>Standards</h3>
+        <p>ISO/IEC 25059 (SQuaRE quality model for AI-based systems) within ISO/IEC JTC1/SC42. Co-creator of the BCS SIGiST component-testing standard, 1994 onwards. Board member, TMMi Foundation.</p>
+      </article>
+      <article class="card accent">
+        <h3>Conference founding</h3>
+        <p>Founding Co-Chair of <strong>ABH 2026</strong>, the first International Conference on AI and Blockchain in Healthcare (Porto, July 2026), now an annual series. Conference Chair, SE-CLOUD 2018 and 2019.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CAREER ══ -->
+<section id="career">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">05</span>
+      <h2>Career</h2>
+      <p class="sec-sub">Twelve years in industrial research, twenty-three in higher education, five in certified practice.</p>
+    </div>
+
+    <figure class="fig reveal">
+      <img src="assets/career_timeline.svg" alt="Timeline from 1985 to 2023: DRDL/ISRO, Lancaster PhD, Liverpool John Moores, Philips Research, Volantis, Leeds Beckett, Forti5, UNISA.">
+    </figure>
+
+    <div class="cols reveal">
+      <article class="card">
+        <h3>Now</h3>
+        <dl class="roles">
+          <dt>2023–</dt><dd>Professor Extraordinarius, School of Computing (CAIDS), University of South Africa</dd>
+          <dt>2021–</dt><dd>Principal Research Consultant &amp; Certified Cyber Security Assessor, Forti5 Technologies</dd>
+          <dt>2023–</dt><dd>Visiting / Adjunct Professor: IIT (ISM) Dhanbad · SIIT Thammasat · Lincoln University College · Southampton</dd>
+          <dt>2014–</dt><dd>Editor-in-Chief, International Journal of Organizational and Collective Intelligence</dd>
+        </dl>
+      </article>
+      <article class="card">
+        <h3>Before</h3>
+        <dl class="roles">
+          <dt>2002–21</dt><dd>Principal Lecturer &amp; Head of SETEP Research Group, Leeds Beckett University</dd>
+          <dt>2000–01</dt><dd>Principal Software Architect, Volantis Systems</dd>
+          <dt>1994–00</dt><dd>Senior Principal Research Scientist, Philips Research Laboratories</dd>
+          <dt>1991–94</dt><dd>Senior Lecturer &amp; Course Leader, Liverpool John Moores University</dd>
+          <dt>1985–88</dt><dd>Senior Research Scientist, real-time high-integrity systems, DRDL / ISRO</dd>
+        </dl>
+      </article>
+      <article class="card">
+        <h3>Collaborations</h3>
+        <p class="tags">
+          <span>Southampton</span><span>Teesside</span><span>NTNU Trondheim</span>
+          <span>IBM T. J. Watson</span><span>UESTC Chengdu</span><span>IIT (ISM) Dhanbad</span>
+          <span>TEXMiN</span><span>NECTEC Thailand</span><span>Nikola Tesla, Belgrade</span>
+          <span>Foundation University Islamabad</span><span>SAP Concur</span><span>Synamedia</span>
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="mono eyebrow light">Get in touch</span>
+        <h2 class="foot-h">Available for research collaboration,<br>doctoral examination and advisory work.</h2>
+      </div>
+      <div class="foot-links">
+        <a href="mailto:muthu.ramachandran@forti5.tech">muthu.ramachandran@forti5.tech</a>
+        <a href="https://www.linkedin.com/in/muthuuk">linkedin.com/in/muthuuk</a>
+        <a href="https://github.com/Muthuuk">github.com/Muthuuk</a>
+        <a href="https://orcid.org/0000-0002-5303-3100">ORCID 0000-0002-5303-3100</a>
+        <a href="https://tinyurl.com/muthu-pub">Full publication list</a>
+      </div>
+    </div>
+    <p class="colophon mono">
+      Leeds, United Kingdom · Forti5 Technologies Ltd · University of South Africa<br>
+      Diagrams are editable SVG. Built as a static site — no tracking, no cookies, no analytics.
+    </p>
+  </div>
+</footer>
+
+</main>
+
+<script>
+// Reveal on scroll, respecting reduced-motion preference.
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    els.forEach(function (e) { e.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+  els.forEach(function (e) { io.observe(e); });
+})();
+
+// Mark the section currently in view in the nav.
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.masthead nav a'));
+  var ids = links.map(function (a) { return a.getAttribute('href').slice(1); });
+  var secs = ids.map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  if (!secs.length || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      links.forEach(function (a) { a.classList.remove('here'); });
+      var m = links.filter(function (a) { return a.getAttribute('href') === '#' + en.target.id; })[0];
+      if (m) m.classList.add('here');
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  secs.forEach(function (s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>
