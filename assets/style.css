@@ -298,3 +298,5 @@ section{scroll-margin-top:4rem}
   border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-.12rem) rotate(-45deg)}
 .masthead nav details[open]>summary::before{transform:translateY(-.16rem) rotate(45deg)}
 .area-apps a{white-space:nowrap}
+.profiles{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 1.8rem;font-size:.95rem;font-weight:500}
+.profiles a{padding:.25rem 0}
