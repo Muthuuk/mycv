@@ -204,6 +204,15 @@ footer{background:var(--navy);color:#E8EFF3;padding:4.2rem 0 2.4rem}
 .app p{margin:0;font-size:.9rem;line-height:1.5;flex:1}
 .app .app-links{flex:none;margin-top:.7rem;display:flex;gap:1.1rem;font-size:.86rem;font-weight:500}
 .app-links a{padding:.25rem 0}
+.apps.wide{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.app .inp{flex:none;margin-top:.7rem;font-size:.86rem;color:var(--muted)}
+.adopt{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.5}
+.adopt th{text-align:left;font-size:.8rem;color:var(--muted);font-weight:500;padding:0 .8rem .6rem 0}
+.adopt td{vertical-align:top;padding:.8rem .8rem .8rem 0;border-top:1px solid var(--line)}
+.adopt td:first-child{width:46%}
+.quote{margin:0 0 1.1rem;background:var(--amber);border-radius:10px;padding:1.4rem 1.5rem}
+.quote blockquote{margin:0;font-family:var(--display);font-size:1.16rem;line-height:1.45;color:var(--navy)}
+.quote figcaption{margin-top:.8rem;font-size:.86rem;color:var(--muted)}
 .dims{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(9.2rem,1fr));margin-bottom:2.2rem}
 .dim{background:var(--navy);color:#fff;border-radius:10px;padding:1rem;font-size:.86rem;line-height:1.4}
 .dim .ltr{display:block;font-family:var(--display);font-weight:700;font-size:1.9rem;line-height:1;color:#F2B56B}
