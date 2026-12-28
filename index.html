@@ -13,29 +13,38 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261228">
+<link rel="stylesheet" href="assets/style.css?v=20261228b">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
 
+<script>document.documentElement.className='js'</script>
 <header class="masthead">
   <div class="wrap mast-inner">
     <div class="mast-id">
       <span class="mono eyebrow">Forti5 Technologies · UNISA</span>
       <a class="mast-name" href="#top">M. Ramachandran</a>
     </div>
-    <nav aria-label="Sections">
-      <a href="#healthcare">AI in healthcare</a>
-      <a href="#trust">Trust model</a>
-      <a href="#cyber">Cyber security</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#books">Books</a>
-      <a href="#practice">Practice</a>
-      <a href="#career">Career</a>
-      <a href="#contact">Contact</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Sections">
+      <ul>
+        <li><a class="sec" href="#research">Research</a>
+        <ul class="subm">
+          <li><a class="sec" href="#healthcare">AI in healthcare</a>
+            <details><summary>15 apps<span class="vh"> in AI in healthcare</span></summary><ul><li><a href="#app-uroagent">UroAgent</a></li><li><a href="#app-urosentinel">UroSentinel</a></li><li><a href="#app-virtualmdt-rx">VirtualMDT-Rx</a></li><li><a href="#app-gp-sentinel">GP-Sentinel</a></li><li><a href="#app-radsentinel">RadSentinel</a></li><li><a href="#app-haematrust">HaemaTrust</a></li><li><a href="#app-spa-sentinel">SpA-Sentinel</a></li><li><a href="#app-ibd-sentinel">IBD-Sentinel</a></li><li><a href="#app-immunoagent">ImmunoAgent</a></li><li><a href="#app-cardiosentinel">CardioSentinel</a></li><li><a href="#app-diasentinel">DiaSentinel</a></li><li><a href="#app-gynaesentinel">GynaeSentinel</a></li><li><a href="#app-plastorthosentinel">PlastOrthoSentinel</a></li><li><a href="#app-mindbridge">MindBridge</a></li><li><a href="#app-herblink">HerbLink</a></li></ul></details></li>
+          <li><a class="sec" href="#trust">Trust model</a>
+            <details><summary>2 apps<span class="vh"> in Trust model</span></summary><ul><li><a href="#app-trust-sentinel">Trust-Sentinel</a></li><li><a href="#app-chaintrust-sentinel">ChainTrust Sentinel</a></li></ul></details></li>
+          <li><a class="sec" href="#cyber">AI for cyber security</a>
+            <details><summary>5 apps<span class="vh"> in AI for cyber security</span></summary><ul><li><a href="#app-agentguard-sentinel">AgentGuard-Sentinel</a></li><li><a href="#app-scam-sentinel">Scam-Sentinel</a></li><li><a href="#app-ransom-sentinel">Ransom-Sentinel</a></li><li><a href="#app-essentials-sentinel">Essentials-Sentinel</a></li><li><a href="#app-quantum-sentinel">Quantum-Sentinel</a></li></ul></details></li>
+          <li><a class="sec" href="#publications">Publications</a></li>
+        </ul></li>
+        <li><a class="sec" href="#teaching">Teaching</a></li>
+        <li><a class="sec" href="#books">Books</a></li>
+        <li><a class="sec" href="#practice">Practice</a></li>
+        <li><a class="sec" href="#career">Career</a></li>
+        <li><a class="sec" href="#contact">Contact</a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -54,7 +63,7 @@
       now AI and blockchain. My current work turns it into 15 open AI agent
       apps for healthcare, and a trust model for judging any AI tool.
     </p>
-    <p class="btns reveal"><a class="btn" href="#healthcare">See the healthcare apps</a><a class="btn ghost" href="https://muthuuk.github.io/My-Publications/">Full list of publications</a></p>
+    <p class="btns reveal"><a class="btn" href="#research">See my research</a><a class="btn ghost" href="https://muthuuk.github.io/My-Publications/">Full list of publications</a></p>
 
     <ul class="creds reveal">
       <li><span class="mono">PhD</span> Lancaster, under Ian Sommerville</li>
@@ -82,107 +91,17 @@
   </div>
 </section>
 
-<!-- ══ AI IN HEALTHCARE ══ -->
-<section id="healthcare">
+<!-- ══ RESEARCH ══ -->
+<section id="research">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="mono sec-num">01</span>
-      <h2>AI in healthcare</h2>
-      <p class="sec-sub">A family of open-source AI agent apps, each built around one clinical question. They are free to try, the code is public, and the clinician always makes the decision.</p>
-    </div>
-    <div class="stat-row reveal">
-      <div class="stat"><span class="big">15</span><span class="lbl">clinical and wellbeing apps, free to try online</span></div>
-      <div class="stat"><span class="big">7</span><span class="lbl">companion apps for trust and cyber security</span></div>
-      <div class="stat"><span class="big">21</span><span class="lbl">apps archived on Zenodo with a citable DOI</span></div>
-      <div class="stat"><span class="big">14</span><span class="lbl"><a href="#publications">new journal articles</a> accepted, under review or in revision</span></div>
-    </div>
-    <h3 class="grp reveal">Urology and prescribing</h3>
-<div class="apps reveal"><article class="app"><h4>UroAgent</h4><p>Several agents working together on overactive bladder, bladder pain and urinary infection.</p><p class="app-links"><a href="https://huggingface.co/spaces/muthuuk/uroagent" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/UroAgent" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24541153" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>UroSentinel</h4><p>Explainable bladder-health screening that shows the reasons behind each result.</p><p class="app-links"><a href="https://urosentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Urology-Sentinel" target="_blank" rel="noopener">Code</a></p></article>
-<article class="app"><h4>VirtualMDT-Rx</h4><p>A virtual team of specialists that checks a prescription for side effects and clashes.</p><p class="app-links"><a href="https://virtualmdt-rx.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/VirtualMDT-Rx" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24599033" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>GP-Sentinel</h4><p>Flu vaccine tracking and check-ins on vulnerable patients for GP surgeries, shown on invented patients.</p><p class="app-links"><a href="https://gp-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/GP-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25505504" target="_blank" rel="noopener">DOI</a></p></article></div>
-<h3 class="grp reveal">Diagnosis and long-term conditions</h3>
-<div class="apps reveal"><article class="app"><h4>RadSentinel</h4><p>From chest X-ray to signed report, with report checks and a tamper-evident record.</p><p class="app-links"><a href="https://radsentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/RadSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25131028" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>HaemaTrust</h4><p>A step-by-step pathway for diagnosing blood disorders.</p><p class="app-links"><a href="https://haematrust.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/HaemaTrust" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24692757" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>SpA-Sentinel</h4><p>Helps tell an ankylosing spondylitis flare from an infection, and checks drug choices.</p><p class="app-links"><a href="https://spa-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/SpA-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24922822" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>IBD-Sentinel</h4><p>Support for Crohn’s disease, ulcerative colitis and stoma care.</p><p class="app-links"><a href="https://ibd-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/IBD-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24791556" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>ImmunoAgent</h4><p>Decision support for everyday clinical immunology.</p><p class="app-links"><a href="https://immunoagent.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/ImmunoAgent" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24733385" target="_blank" rel="noopener">DOI</a></p></article></div>
-<h3 class="grp reveal">Specialties and wellbeing</h3>
-<div class="apps reveal"><article class="app"><h4>CardioSentinel</h4><p>Chest pain, heart risk, rhythm and blood pressure.</p><p class="app-links"><a href="https://cardiosentinel-c31a.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/CardioSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361318" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>DiaSentinel</h4><p>Diabetes risk, glucose reports, low-sugar safety and foot risk.</p><p class="app-links"><a href="https://diasentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/DiaSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361328" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>GynaeSentinel</h4><p>Urgent signs, cycles, PCOS, endometriosis and pregnancy risk.</p><p class="app-links"><a href="https://gynaesentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/GynaeSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361320" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>PlastOrthoSentinel</h4><p>Plastic and orthopaedic surgery: preparation, wounds and fractures.</p><p class="app-links"><a href="https://plastorthosentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/PlastOrthoSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361341" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>MindBridge</h4><p>Wellbeing support and learning on stress and low mood. Not a crisis service.</p><p class="app-links"><a href="https://mindbridge-4gki.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/MindBridge" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24733295" target="_blank" rel="noopener">DOI</a></p></article>
-<article class="app"><h4>HerbLink</h4><p>Links herbal medicines and supplements to open data on drug interactions.</p><p class="app-links"><a href="https://herblink-0y46.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/HerbLink" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24733351" target="_blank" rel="noopener">DOI</a></p></article></div>
-
-    <p class="note reveal">These are research prototypes, not medical devices, and must not be used to treat patients. Free hosting means the first visit can take up to a minute to load.</p>
-    <div class="cols reveal" style="margin-top:2.2rem">
-      <article class="card"><h3>How they are tested</h3><p>Apps are being run through made-up patient cases with answers taken from UK guidelines, and compared with a commercial clinical answer tool. The articles report the failures as well as the passes, so each fault can be traced and fixed.</p></article>
-      <article class="card"><h3>Leading the field</h3><ul class="tight"><li>Founding Co-Chair, <a href="https://abh.scitevents.org/Home.aspx" target="_blank" rel="noopener">ABH</a>, the international conference on AI and Blockchain in Healthcare: Porto 2026, Rome 22–23 July 2027. ABH 2027 includes a <a href="https://abh.scitevents.org/CSH.aspx" target="_blank" rel="noopener">special session on Cybersecurity in Healthcare</a>, chaired by Nader Sohrabi Safa, University of Worcester</li><li>AI and Ethics Workstream Lead, CDHL</li><li>Speaker, SurgTech 2026</li><li>Editorial board, <em>Blockchain in Healthcare Today</em></li></ul></article>
-      <article class="card"><h3>Books behind the work</h3><p><em>A Strategic Guide to AI in Healthcare</em> (Routledge, 2026) and <em>A Clinical Guide to AI in Healthcare</em> (Routledge, in production). See <a href="#books">Books</a>.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ══ TRUST MODEL ══ -->
-<section class="band" id="trust">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="mono sec-num">02</span>
-      <h2>The trust model</h2>
-      <p class="sec-sub">Accuracy alone does not make an AI tool safe to use. The Integrated AI Trust Assessment Model, V-EGRCSPbyD, asks seven questions at every stage of a tool’s life, from first idea to daily use.</p>
-    </div>
-    <div class="dims reveal"><div class="dim"><span class="ltr">V</span><strong>Validation</strong><span>Does it work on new patients?</span></div><div class="dim"><span class="ltr">E</span><strong>Ethics</strong><span>Is it fair, and explained?</span></div><div class="dim"><span class="ltr">G</span><strong>Governance</strong><span>Who is accountable?</span></div><div class="dim"><span class="ltr">R</span><strong>Risk</strong><span>What could go wrong?</span></div><div class="dim"><span class="ltr">C</span><strong>Compliance</strong><span>Does it meet the law?</span></div><div class="dim"><span class="ltr">S</span><strong>Security</strong><span>Can it be attacked?</span></div><div class="dim"><span class="ltr">P</span><strong>Privacy</strong><span>Is patient data protected?</span></div></div>
-    <div class="trust-grid">
-      <figure class="fig reveal"><img src="assets/trust_vmodel.svg" alt="V model: requirements and design lead down to build, then verify and validate lead back up. Verify checks the design, validate checks the requirements, and operation follows.">
-      <figcaption>The V model of the AI life cycle. Each planning stage on the left is checked by a testing stage on the right, and all seven questions are asked at each one.</figcaption></figure>
-      <div class="reveal">
-        <article class="card"><h3>From V-EGRCSbyD to V-EGRCSPbyD</h3><p>The original framework covered validation, ethics, governance, risk, compliance and security. Privacy is now a dimension of its own, and the model has a scored assessment form and an AI readiness check for smaller organisations.</p></article>
-        <article class="card"><h3>The Toothbrush Test</h3><p>Would a clinician willingly use this tool every day? Five criteria: clinical usefulness, ease of use, safety and reliability, measurable benefit, and accessibility and sustainability.</p></article>
-      </div>
-    </div>
-    <h3 class="grp reveal">The model, working as software</h3>
-    <div class="apps two reveal"><article class="app key"><h4>Trust-Sentinel</h4><p>Six agents that score a clinical AI tool for trust, ethics, privacy, AI security, cyber defence and risk, then produce one action plan.</p><p class="app-links"><a href="https://trust-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Trust-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24804831" target="_blank" rel="noopener">DOI</a></p></article><article class="app key"><h4>ChainTrust Sentinel</h4><p>Applies the same trust model to AI that looks for crypto money laundering.</p><p class="app-links"><a href="https://chaintrust-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/ChainTrust-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25419484" target="_blank" rel="noopener">DOI</a></p></article></div>
-  </div>
-</section>
-
-<!-- ══ AI FOR CYBER SECURITY ══ -->
-<section id="cyber">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="mono sec-num">03</span>
-      <h2>AI for cyber security</h2>
-      <p class="sec-sub">Five free, open-source apps that turn the two Springer volumes of <em>Guide to AI for Cybersecurity</em> into tools for managers, small organisations and families.</p>
-    </div>
-    <div class="apps wide reveal"><article class="app"><h4>AgentGuard-Sentinel</h4><p>Shows a manager what could go wrong if an AI agent (an AI program that can act, not only answer) is tricked or makes a mistake, and what to fix first.</p><p class="inp"><strong>You give it:</strong> a short form about the agent: its job, what it can do, who approves its actions and which safeguards are in place.</p><p class="app-links"><a href="https://agentguard-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/AgentGuard-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25584962" target="_blank" rel="noopener">DOI</a></p></article><article class="app"><h4>Scam-Sentinel</h4><p>Points out the warning signs in a suspicious message, explains why they matter and says what to do next. It never tells you a message is safe.</p><p class="inp"><strong>You give it:</strong> a text, email or chat message, or a web address.</p><p class="app-links"><a href="https://scam-sentinel-eoun.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Scam-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25609554" target="_blank" rel="noopener">DOI</a></p></article><article class="app"><h4>Ransom-Sentinel</h4><p>A practice ransomware attack for managers: nine decisions against the clock, then a debrief and an improvement plan.</p><p class="inp"><strong>You give it:</strong> your team’s decisions as the made-up attack unfolds.</p><p class="app-links"><a href="https://ransom-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Ransom-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25616574" target="_blank" rel="noopener">DOI</a></p></article><article class="app"><h4>Essentials-Sentinel</h4><p>A plain-language self-check of the Cyber Essentials basics before you apply, with an action plan and links to other countries’ frameworks. Unofficial, and not a certificate.</p><p class="inp"><strong>You give it:</strong> what equipment and services you have, and answers under the five controls.</p><p class="app-links"><a href="https://essentials-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Essentials-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25626257" target="_blank" rel="noopener">DOI</a></p></article><article class="app"><h4>Quantum-Sentinel</h4><p>Finds the encryption that future quantum computers could break, and plans the change up to 2035.</p><p class="inp"><strong>You give it:</strong> a list of the systems you rely on and how long their information must stay private.</p><p class="app-links"><a href="https://quantum-sentinel-4ebc.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Quantum-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25626250" target="_blank" rel="noopener">DOI</a></p></article></div>
-    <p class="note reveal">Research prototypes for teaching and evaluation. They are not a security test, a certificate or legal advice.</p>
-    <h3 class="grp reveal">The book in classrooms around the world</h3>
-    <div class="trust-grid">
-      <div class="card reveal"><table class="adopt">
-        <thead><tr><th scope="col">Where</th><th scope="col">How the book is used</th></tr></thead>
-        <tbody>
-        <tr><td><strong>San Diego State University</strong><br>United States</td><td>Textbook for the AI and Cybersecurity course, with the companion labs, from January 2027</td></tr>
-        <tr><td><strong>Colorado State University</strong><br>United States</td><td>Planned for a spring 2027 course</td></tr>
-        <tr><td><strong>University of Oldenburg</strong><br>Germany</td><td>Parts of the book being adopted in courses</td></tr>
-        <tr><td><strong>University of Worcester</strong><br>United Kingdom</td><td>Volume 1 adopted for cyber security teaching</td></tr>
-        </tbody></table></div>
-      <div class="reveal">
-        <figure class="quote"><blockquote>“Thank you for a wonderful textbook in AI and cybersecurity.. actually the best textbook in the area I’ve seen. … It’s a complete textbook.”</blockquote>
-        <figcaption>Dr Gus Hanna, Lecturer in Computer Science, San Diego State University</figcaption></figure>
-        <article class="card"><h3>Free teaching materials</h3><p>Every chapter of Volume 1 has an <a href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/" target="_blank" rel="noopener">online lesson</a> and a <a href="https://muthuuk.github.io/AI-for-Cybersecurity-Labs/" target="_blank" rel="noopener">practical lab</a> that runs in a web browser. Lecturers who adopt the book also get slides, an instructor manual and assessment questions.</p><p style="margin-top:.7rem"><a href="https://forms.cloud.microsoft/e/yczjM4T4yy" target="_blank" rel="noopener">Give your own feedback on the labs</a></p></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ RESEARCH ══ -->
-<section class="band" id="research">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="mono sec-num">04</span>
       <h2>Research</h2>
       <p class="sec-sub">Frameworks and methods a practitioner can pick up and apply, rather than observations about a phenomenon.</p>
     </div>
+
+    <h3 class="grp reveal" style="margin-top:0">Research areas I lead</h3>
+    <div class="areas reveal"><article class="area"><h4><a href="#healthcare">AI in healthcare</a></h4><p>Apps that help clinicians and patients with one clear question at a time, now being tested against UK guidelines.</p><p class="area-apps"><strong>15 apps:</strong> <a href="#app-uroagent">UroAgent</a> · <a href="#app-urosentinel">UroSentinel</a> · <a href="#app-virtualmdt-rx">VirtualMDT-Rx</a> · <a href="#app-gp-sentinel">GP-Sentinel</a> · <a href="#app-radsentinel">RadSentinel</a> · <a href="#app-haematrust">HaemaTrust</a> · <a href="#app-spa-sentinel">SpA-Sentinel</a> · <a href="#app-ibd-sentinel">IBD-Sentinel</a> · <a href="#app-immunoagent">ImmunoAgent</a> · <a href="#app-cardiosentinel">CardioSentinel</a> · <a href="#app-diasentinel">DiaSentinel</a> · <a href="#app-gynaesentinel">GynaeSentinel</a> · <a href="#app-plastorthosentinel">PlastOrthoSentinel</a> · <a href="#app-mindbridge">MindBridge</a> · <a href="#app-herblink">HerbLink</a></p></article><article class="area"><h4><a href="#trust">The trust model</a></h4><p>Seven questions for deciding whether an AI tool is safe to use, from first idea to daily use.</p><p class="area-apps"><strong>2 apps:</strong> <a href="#app-trust-sentinel">Trust-Sentinel</a> · <a href="#app-chaintrust-sentinel">ChainTrust Sentinel</a></p></article><article class="area"><h4><a href="#cyber">AI for cyber security</a></h4><p>Tools that help managers, small organisations and families, built on the two Springer volumes.</p><p class="area-apps"><strong>5 apps:</strong> <a href="#app-agentguard-sentinel">AgentGuard-Sentinel</a> · <a href="#app-scam-sentinel">Scam-Sentinel</a> · <a href="#app-ransom-sentinel">Ransom-Sentinel</a> · <a href="#app-essentials-sentinel">Essentials-Sentinel</a> · <a href="#app-quantum-sentinel">Quantum-Sentinel</a></p></article></div>
 
     <figure class="fig reveal">
       <img src="assets/research_output.svg" alt="Radial chart of research output: 200+ refereed conference papers, 60 journal articles, 45+ book chapters, 16 edited books, 12 authored books, 30+ PhD completions, 20 keynotes, 25 conference chair roles. Centre shows h-index 17 and over 1,500 citations.">
@@ -204,6 +123,16 @@
           <li><strong>SEF-SCC</strong> — software engineering framework for service and cloud computing</li>
           <li><strong>PRISM</strong> — software process improvement, deployed in four companies</li>
           <li><strong>Koala</strong> — component model, co-originated at Philips and shipped in products</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Research leadership</h3>
+        <ul class="tight">
+          <li>Founding Co-Chair, <a href="https://abh.scitevents.org/Home.aspx" target="_blank" rel="noopener">ABH</a>, the conference on AI and Blockchain in Healthcare</li>
+          <li>AI and Ethics Workstream Lead, CDHL</li>
+          <li>Editor-in-Chief, International Journal of Organizational and Collective Intelligence</li>
+          <li>Head of the SETEP Research Group, Leeds Beckett University, 2002–21</li>
+          <li>30+ PhD completions supervised</li>
         </ul>
       </article>
       <article class="card">
@@ -235,11 +164,104 @@
   </div>
 </section>
 
+<!-- ══ AI IN HEALTHCARE ══ -->
+<section class="band" id="healthcare">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">1.1</span>
+      <h2>AI in healthcare</h2>
+      <p class="sec-sub">A family of open-source AI agent apps, each built around one clinical question. They are free to try, the code is public, and the clinician always makes the decision.</p>
+    </div>
+    <div class="stat-row reveal">
+      <div class="stat"><span class="big">15</span><span class="lbl">clinical and wellbeing apps, free to try online</span></div>
+      <div class="stat"><span class="big">7</span><span class="lbl">companion apps for trust and cyber security</span></div>
+      <div class="stat"><span class="big">21</span><span class="lbl">apps archived on Zenodo with a citable DOI</span></div>
+      <div class="stat"><span class="big">14</span><span class="lbl"><a href="#publications">new journal articles</a> accepted, under review or in revision</span></div>
+    </div>
+    <h3 class="grp reveal">Urology and prescribing</h3>
+<div class="apps reveal"><article class="app" id="app-uroagent"><h4>UroAgent</h4><p>Several agents working together on overactive bladder, bladder pain and urinary infection.</p><p class="app-links"><a href="https://huggingface.co/spaces/muthuuk/uroagent" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/UroAgent" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24541153" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-urosentinel"><h4>UroSentinel</h4><p>Explainable bladder-health screening that shows the reasons behind each result.</p><p class="app-links"><a href="https://urosentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Urology-Sentinel" target="_blank" rel="noopener">Code</a></p></article>
+<article class="app" id="app-virtualmdt-rx"><h4>VirtualMDT-Rx</h4><p>A virtual team of specialists that checks a prescription for side effects and clashes.</p><p class="app-links"><a href="https://virtualmdt-rx.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/VirtualMDT-Rx" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24599033" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-gp-sentinel"><h4>GP-Sentinel</h4><p>Flu vaccine tracking and check-ins on vulnerable patients for GP surgeries, shown on invented patients.</p><p class="app-links"><a href="https://gp-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/GP-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25505504" target="_blank" rel="noopener">DOI</a></p></article></div>
+<h3 class="grp reveal">Diagnosis and long-term conditions</h3>
+<div class="apps reveal"><article class="app" id="app-radsentinel"><h4>RadSentinel</h4><p>From chest X-ray to signed report, with report checks and a tamper-evident record.</p><p class="app-links"><a href="https://radsentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/RadSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25131028" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-haematrust"><h4>HaemaTrust</h4><p>A step-by-step pathway for diagnosing blood disorders.</p><p class="app-links"><a href="https://haematrust.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/HaemaTrust" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24692757" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-spa-sentinel"><h4>SpA-Sentinel</h4><p>Helps tell an ankylosing spondylitis flare from an infection, and checks drug choices.</p><p class="app-links"><a href="https://spa-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/SpA-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24922822" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-ibd-sentinel"><h4>IBD-Sentinel</h4><p>Support for Crohn’s disease, ulcerative colitis and stoma care.</p><p class="app-links"><a href="https://ibd-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/IBD-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24791556" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-immunoagent"><h4>ImmunoAgent</h4><p>Decision support for everyday clinical immunology.</p><p class="app-links"><a href="https://immunoagent.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/ImmunoAgent" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24733385" target="_blank" rel="noopener">DOI</a></p></article></div>
+<h3 class="grp reveal">Specialties and wellbeing</h3>
+<div class="apps reveal"><article class="app" id="app-cardiosentinel"><h4>CardioSentinel</h4><p>Chest pain, heart risk, rhythm and blood pressure.</p><p class="app-links"><a href="https://cardiosentinel-c31a.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/CardioSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361318" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-diasentinel"><h4>DiaSentinel</h4><p>Diabetes risk, glucose reports, low-sugar safety and foot risk.</p><p class="app-links"><a href="https://diasentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/DiaSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361328" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-gynaesentinel"><h4>GynaeSentinel</h4><p>Urgent signs, cycles, PCOS, endometriosis and pregnancy risk.</p><p class="app-links"><a href="https://gynaesentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/GynaeSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361320" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-plastorthosentinel"><h4>PlastOrthoSentinel</h4><p>Plastic and orthopaedic surgery: preparation, wounds and fractures.</p><p class="app-links"><a href="https://plastorthosentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/PlastOrthoSentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25361341" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-mindbridge"><h4>MindBridge</h4><p>Wellbeing support and learning on stress and low mood. Not a crisis service.</p><p class="app-links"><a href="https://mindbridge-4gki.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/MindBridge" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24733295" target="_blank" rel="noopener">DOI</a></p></article>
+<article class="app" id="app-herblink"><h4>HerbLink</h4><p>Links herbal medicines and supplements to open data on drug interactions.</p><p class="app-links"><a href="https://herblink-0y46.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/HerbLink" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24733351" target="_blank" rel="noopener">DOI</a></p></article></div>
+
+    <p class="note reveal">These are research prototypes, not medical devices, and must not be used to treat patients. Free hosting means the first visit can take up to a minute to load.</p>
+    <div class="cols reveal" style="margin-top:2.2rem">
+      <article class="card"><h3>How they are tested</h3><p>Apps are being run through made-up patient cases with answers taken from UK guidelines, and compared with a commercial clinical answer tool. The articles report the failures as well as the passes, so each fault can be traced and fixed.</p></article>
+      <article class="card"><h3>Leading the field</h3><ul class="tight"><li>Founding Co-Chair, <a href="https://abh.scitevents.org/Home.aspx" target="_blank" rel="noopener">ABH</a>, the international conference on AI and Blockchain in Healthcare: Porto 2026, Rome 22–23 July 2027. ABH 2027 includes a <a href="https://abh.scitevents.org/CSH.aspx" target="_blank" rel="noopener">special session on Cybersecurity in Healthcare</a>, chaired by Nader Sohrabi Safa, University of Worcester</li><li>AI and Ethics Workstream Lead, CDHL</li><li>Speaker, SurgTech 2026</li><li>Editorial board, <em>Blockchain in Healthcare Today</em></li></ul></article>
+      <article class="card"><h3>Books behind the work</h3><p><em>A Strategic Guide to AI in Healthcare</em> (Routledge, 2026) and <em>A Clinical Guide to AI in Healthcare</em> (Routledge, in production). See <a href="#books">Books</a>.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TRUST MODEL ══ -->
+<section id="trust">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">1.2</span>
+      <h2>The trust model</h2>
+      <p class="sec-sub">Accuracy alone does not make an AI tool safe to use. The Integrated AI Trust Assessment Model, V-EGRCSPbyD, asks seven questions at every stage of a tool’s life, from first idea to daily use.</p>
+    </div>
+    <div class="dims reveal"><div class="dim"><span class="ltr">V</span><strong>Validation</strong><span>Does it work on new patients?</span></div><div class="dim"><span class="ltr">E</span><strong>Ethics</strong><span>Is it fair, and explained?</span></div><div class="dim"><span class="ltr">G</span><strong>Governance</strong><span>Who is accountable?</span></div><div class="dim"><span class="ltr">R</span><strong>Risk</strong><span>What could go wrong?</span></div><div class="dim"><span class="ltr">C</span><strong>Compliance</strong><span>Does it meet the law?</span></div><div class="dim"><span class="ltr">S</span><strong>Security</strong><span>Can it be attacked?</span></div><div class="dim"><span class="ltr">P</span><strong>Privacy</strong><span>Is patient data protected?</span></div></div>
+    <div class="trust-grid">
+      <figure class="fig reveal"><img src="assets/trust_vmodel.svg" alt="V model: requirements and design lead down to build, then verify and validate lead back up. Verify checks the design, validate checks the requirements, and operation follows.">
+      <figcaption>The V model of the AI life cycle. Each planning stage on the left is checked by a testing stage on the right, and all seven questions are asked at each one.</figcaption></figure>
+      <div class="reveal">
+        <article class="card"><h3>From V-EGRCSbyD to V-EGRCSPbyD</h3><p>The original framework covered validation, ethics, governance, risk, compliance and security. Privacy is now a dimension of its own, and the model has a scored assessment form and an AI readiness check for smaller organisations.</p></article>
+        <article class="card"><h3>The Toothbrush Test</h3><p>Would a clinician willingly use this tool every day? Five criteria: clinical usefulness, ease of use, safety and reliability, measurable benefit, and accessibility and sustainability.</p></article>
+      </div>
+    </div>
+    <h3 class="grp reveal">The model, working as software</h3>
+    <div class="apps two reveal"><article class="app key" id="app-trust-sentinel"><h4>Trust-Sentinel</h4><p>Six agents that score a clinical AI tool for trust, ethics, privacy, AI security, cyber defence and risk, then produce one action plan.</p><p class="app-links"><a href="https://trust-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Trust-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.24804831" target="_blank" rel="noopener">DOI</a></p></article><article class="app key" id="app-chaintrust-sentinel"><h4>ChainTrust Sentinel</h4><p>Applies the same trust model to AI that looks for crypto money laundering.</p><p class="app-links"><a href="https://chaintrust-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/ChainTrust-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25419484" target="_blank" rel="noopener">DOI</a></p></article></div>
+  </div>
+</section>
+
+<!-- ══ AI FOR CYBER SECURITY ══ -->
+<section class="band" id="cyber">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono sec-num">1.3</span>
+      <h2>AI for cyber security</h2>
+      <p class="sec-sub">Five free, open-source apps that turn the two Springer volumes of <em>Guide to AI for Cybersecurity</em> into tools for managers, small organisations and families.</p>
+    </div>
+    <div class="apps wide reveal"><article class="app" id="app-agentguard-sentinel"><h4>AgentGuard-Sentinel</h4><p>Shows a manager what could go wrong if an AI agent (an AI program that can act, not only answer) is tricked or makes a mistake, and what to fix first.</p><p class="inp"><strong>You give it:</strong> a short form about the agent: its job, what it can do, who approves its actions and which safeguards are in place.</p><p class="app-links"><a href="https://agentguard-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/AgentGuard-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25584962" target="_blank" rel="noopener">DOI</a></p></article><article class="app" id="app-scam-sentinel"><h4>Scam-Sentinel</h4><p>Points out the warning signs in a suspicious message, explains why they matter and says what to do next. It never tells you a message is safe.</p><p class="inp"><strong>You give it:</strong> a text, email or chat message, or a web address.</p><p class="app-links"><a href="https://scam-sentinel-eoun.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Scam-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25609554" target="_blank" rel="noopener">DOI</a></p></article><article class="app" id="app-ransom-sentinel"><h4>Ransom-Sentinel</h4><p>A practice ransomware attack for managers: nine decisions against the clock, then a debrief and an improvement plan.</p><p class="inp"><strong>You give it:</strong> your team’s decisions as the made-up attack unfolds.</p><p class="app-links"><a href="https://ransom-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Ransom-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25616574" target="_blank" rel="noopener">DOI</a></p></article><article class="app" id="app-essentials-sentinel"><h4>Essentials-Sentinel</h4><p>A plain-language self-check of the Cyber Essentials basics before you apply, with an action plan and links to other countries’ frameworks. Unofficial, and not a certificate.</p><p class="inp"><strong>You give it:</strong> what equipment and services you have, and answers under the five controls.</p><p class="app-links"><a href="https://essentials-sentinel.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Essentials-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25626257" target="_blank" rel="noopener">DOI</a></p></article><article class="app" id="app-quantum-sentinel"><h4>Quantum-Sentinel</h4><p>Finds the encryption that future quantum computers could break, and plans the change up to 2035.</p><p class="inp"><strong>You give it:</strong> a list of the systems you rely on and how long their information must stay private.</p><p class="app-links"><a href="https://quantum-sentinel-4ebc.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/Muthuuk/Quantum-Sentinel" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.25626250" target="_blank" rel="noopener">DOI</a></p></article></div>
+    <p class="note reveal">Research prototypes for teaching and evaluation. They are not a security test, a certificate or legal advice.</p>
+    <h3 class="grp reveal">The book in classrooms around the world</h3>
+    <div class="trust-grid">
+      <div class="card reveal"><table class="adopt">
+        <thead><tr><th scope="col">Where</th><th scope="col">How the book is used</th></tr></thead>
+        <tbody>
+        <tr><td><strong>San Diego State University</strong><br>United States</td><td>Textbook for the AI and Cybersecurity course, with the companion labs, from January 2027</td></tr>
+        <tr><td><strong>Colorado State University</strong><br>United States</td><td>Planned for a spring 2027 course</td></tr>
+        <tr><td><strong>University of Oldenburg</strong><br>Germany</td><td>Parts of the book being adopted in courses</td></tr>
+        <tr><td><strong>University of Worcester</strong><br>United Kingdom</td><td>Volume 1 adopted for cyber security teaching</td></tr>
+        </tbody></table></div>
+      <div class="reveal">
+        <figure class="quote"><blockquote>“Thank you for a wonderful textbook in AI and cybersecurity.. actually the best textbook in the area I’ve seen. … It’s a complete textbook.”</blockquote>
+        <figcaption>Dr Gus Hanna, Lecturer in Computer Science, San Diego State University</figcaption></figure>
+        <article class="card"><h3>Free teaching materials</h3><p>Every chapter of Volume 1 has an <a href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/" target="_blank" rel="noopener">online lesson</a> and a <a href="https://muthuuk.github.io/AI-for-Cybersecurity-Labs/" target="_blank" rel="noopener">practical lab</a> that runs in a web browser. Lecturers who adopt the book also get slides, an instructor manual and assessment questions.</p><p style="margin-top:.7rem"><a href="https://forms.cloud.microsoft/e/yczjM4T4yy" target="_blank" rel="noopener">Give your own feedback on the labs</a></p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ══ PUBLICATIONS ══ -->
 <section id="publications">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="mono sec-num">05</span>
+      <span class="mono sec-num">1.4</span>
       <h2>Journal publications</h2>
       <p class="sec-sub">Newest work first. Books, chapters and conference papers are on the separate publications site.</p>
       <p class="btns"><a class="btn" href="https://muthuuk.github.io/My-Publications/">Full list of publications</a><a class="btn ghost" href="https://orcid.org/0000-0002-5303-3100">ORCID</a><a class="btn ghost" href="https://www.scopus.com/authid/detail.uri?authorId=8676632200">Scopus</a></p>
@@ -257,7 +279,7 @@
 <section class="band" id="teaching">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="mono sec-num">06</span>
+      <span class="mono sec-num">02</span>
       <h2>Teaching</h2>
       <p class="sec-sub">Producing judgement, not recall. Students will spend a career making decisions under uncertainty, with incomplete information.</p>
     </div>
@@ -313,7 +335,7 @@
 <section id="books">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="mono sec-num">07</span>
+      <span class="mono sec-num">03</span>
       <h2>Books</h2>
       <p class="sec-sub">Twelve authored, sixteen edited, forty-five chapters. A textbook adopted onto a programme reaches every student who takes the module, for years.</p>
     </div>
@@ -374,7 +396,7 @@
 <section class="band" id="practice">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="mono sec-num">08</span>
+      <span class="mono sec-num">04</span>
       <h2>Practice</h2>
       <p class="sec-sub">The part that keeps the research honest. I see where national guidance breaks down, because I watch it break down.</p>
     </div>
@@ -412,7 +434,7 @@
 <section id="career">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="mono sec-num">09</span>
+      <span class="mono sec-num">05</span>
       <h2>Career</h2>
       <p class="sec-sub">Twelve years in industrial research, twenty-three in higher education, five in certified practice.</p>
     </div>
@@ -498,7 +520,7 @@
 
 // Mark the section currently in view in the nav.
 (function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.masthead nav a'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.masthead nav a.sec'));
   var ids = links.map(function (a) { return a.getAttribute('href').slice(1); });
   var secs = ids.map(function (id) { return document.getElementById(id); }).filter(Boolean);
   if (!secs.length || !('IntersectionObserver' in window)) return;
@@ -507,10 +529,25 @@
       if (!en.isIntersecting) return;
       links.forEach(function (a) { a.classList.remove('here'); });
       var m = links.filter(function (a) { return a.getAttribute('href') === '#' + en.target.id; })[0];
-      if (m) m.classList.add('here');
+      if (!m) return;
+      m.classList.add('here');
+      // On wide screens, open the app list of the area being read.
+      if (window.matchMedia('(min-width:72rem)').matches) {
+        var mine = m.parentNode.querySelector(':scope > details');
+        document.querySelectorAll('.masthead details').forEach(function (d) { d.open = d === mine; });
+      }
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   secs.forEach(function (s) { io.observe(s); });
+})();
+
+// Menu button on small screens.
+(function () {
+  var head = document.querySelector('.masthead'), btn = document.querySelector('.menu-btn');
+  function set(o) { head.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); }
+  btn.addEventListener('click', function () { set(!head.classList.contains('open')); });
+  head.addEventListener('click', function (e) { if (e.target.closest('nav a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && head.classList.contains('open')) { set(false); btn.focus(); } });
 })();
 </script>
 </body>
