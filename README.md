@@ -19,13 +19,14 @@ alongside it as a separate project site.
 
 ## Editing the diagrams
 
-All five diagrams are **editable SVG** in `assets/`. Open any of them in
+All six diagrams are **editable SVG** in `assets/`. Open any of them in
 Inkscape, Illustrator, Figma or a text editor — the text is real text,
 not outlines, so it can be corrected without redrawing.
 
 | File | Shows |
 |---|---|
 | `impact_snapshot.svg` | Five headline figures and the assessor credential |
+| `trust_vmodel.svg` | The trust model on the V-shaped AI life cycle |
 | `research_output.svg` | Radial chart of output by type, h-index at the centre |
 | `research_themes.svg` | Four research themes with sub-areas |
 | `teaching_methods.svg` | Six methods radiating from Neural Pathway Based Learning |
@@ -46,6 +47,6 @@ the top of the file.
 ```
 index.html          the whole page
 assets/style.css    all styling
-assets/*.svg        five editable diagrams
+assets/*.svg        six editable diagrams
 .nojekyll           tells GitHub Pages to serve files as-is
 ```
